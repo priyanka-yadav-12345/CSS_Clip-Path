@@ -1,0 +1,26 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+img{
+    /*clip-path:circle(40% at 50% 50%);*/
+    /*clip-path:circle(40% at 100% 50%);*/
+    /*clip-path:circle(60% at 0% 0%);*/
+    /*clip-path:circle(60% at 0% 0%);*/
+    /*clip-path:circle(60% at 100% 0%);*/
+    /*clip-path:ellipse(10% 40% at 50% 50%);*/
+    /*clip-path:ellipse(40% 30% at 50% 50%);*/
+    /*clip-path:ellipse(10% 40% at 80% 50%);*/
+    /*clip-path:ellipse(10% 40% at 0% 50%);*/
+    /*clip-path:inset(5% 20% 15% 10%);*/
+    
+    /*clip-path:inset(25% 40% 35% 40%);*/
+    /*clip-path:polygon(50% 0%, 0% 100%, 100% 100%);*/
+    clip-path:polygon(50% 0%, 100% 50%,50% 100%,0% 50%);
+    }
+    #box
+    {
+        width:800px;
+        height:700px;
+        background:brown;
+        clip-path:polygon(50% 0%,100% 50%,50% 100%,0% 50%);
+    }
